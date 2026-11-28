@@ -373,7 +373,7 @@ h1 {
 
 @media (max-width: 600px) {
   :root {
-    --font-size-article: 1.1875rem; /* 19px on phones */
+    --font-size-article: 1.15625rem; /* 18.5px on phones */
   }
 
   .page {
