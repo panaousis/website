@@ -5,7 +5,7 @@
 :root {
   --font-sans: "Inter", -apple-system, "Segoe UI", Arial, sans-serif;
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --font-size-body: 1.15625rem;  /* 18.5px */
+  --font-size-body: 1.125rem;    /* 18px */
   --font-size-article: 1.125rem; /* 18px — long-form blog posts */
   --line-height-body: 1.6;
   --line-height-article: 1.65;
@@ -373,6 +373,7 @@ h1 {
 
 @media (max-width: 600px) {
   :root {
+    --font-size-body: 1.15625rem;    /* 18.5px on phones */
     --font-size-article: 1.15625rem; /* 18.5px on phones */
   }
 
